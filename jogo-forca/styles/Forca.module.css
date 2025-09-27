@@ -1,0 +1,233 @@
+.container{
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(80% 80% at 50% 50%, #ffffff 0%, #f2f5f7 60%, #e9eef2 100%);
+  padding: 2rem;
+}
+
+.cartao{
+  width: min(980px, 100%);
+  background: #fff;
+  border-radius: 18px;
+  box-shadow: 0 12px 30px rgba(0,0,0,.08);
+  padding: 1.8rem;
+  border: 1px solid #eef2f7;
+}
+
+.cabecalho{
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.cabecalho h1{
+  font-size: 1.75rem;
+  letter-spacing: .5px;
+  margin: 0;
+}
+
+.subtitulo{
+  color: #5b6b7a;
+  margin: 0;
+}
+
+.etapa{
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 1.5rem;
+  align-items: center;
+}
+
+.painelInfo{
+  display: grid;
+  gap: 1rem;
+}
+
+.rotulo{
+  font-size: .85rem;
+  color: #6b7a8a;
+  margin-bottom: .25rem;
+}
+
+.etiqueta{
+  display: inline-block;
+  padding: .35rem .7rem;
+  background: #f0f7ff;
+  color: #0b63ce;
+  border: 1px solid #cfe3ff;
+  border-radius: 999px;
+  font-weight: 700;
+  min-width: 2.2rem;
+  text-align: center;
+}
+
+.palavra{
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  letter-spacing: .35rem;
+  font-size: 2rem;
+  background: #0b1b2a;
+  color: #e6f2ff;
+  padding: .9rem 1rem;
+  border-radius: 12px;
+  border: 1px solid #122a40;
+  box-shadow: inset 0 0 0 1px rgba(255,255,255,.04);
+  user-select: none;
+}
+
+.linhaEntrada{
+  display: flex;
+  gap: .6rem;
+  margin: 1.25rem 0 .75rem;
+  flex-wrap: wrap;
+}
+
+.campo{
+  flex: 1 1 180px;
+  height: 42px;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  padding: 0 .9rem;
+  font-size: 1rem;
+}
+
+.botaoPrincipal{
+  height: 42px;
+  padding: 0 1rem;
+  border-radius: 10px;
+  border: 0;
+  background: linear-gradient(180deg, #2f80ed 0%, #1363d1 100%);
+  color: #fff;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.botaoPrincipal:disabled{
+  opacity: .6; cursor: not-allowed;
+}
+
+.botaoSecundario{
+  height: 42px;
+  padding: 0 1rem;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  background: #fff;
+  color: #1f2d3a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.teclado{
+  display: grid;
+  grid-template-columns: repeat(14, minmax(0, 1fr));
+  gap: .4rem;
+  margin: .4rem 0 1rem;
+}
+
+.tecla{
+  height: 38px;
+  border-radius: 8px;
+  border: 1px solid #d9e2ec;
+  background: #f8fafc;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.tecla:disabled{
+  background: #eef2f7;
+  color: #9aa7b5;
+  cursor: not-allowed;
+}
+
+.listaTentativas{
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: .8rem;
+  margin-top: .6rem;
+}
+
+.grupoChips{
+  display: flex;
+  flex-wrap: wrap;
+  gap: .4rem;
+}
+
+.chip{
+  padding: .25rem .5rem;
+  border-radius: 999px;
+  font-size: .85rem;
+  border: 1px solid transparent;
+}
+
+.verde{
+  background: #e6f8ee;
+  color: #136f3a;
+  border-color: #bdeccd;
+}
+
+.vermelho{
+  background: #ffecec;
+  color: #a61b1b;
+  border-color: #ffc9c9;
+}
+
+.inativo{
+  color: #98a6b5;
+}
+
+.resultado{
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 12px;
+  border: 1px solid;
+}
+
+.vitoria{
+  background: #e9f8ff;
+  color: #0a577a;
+  border-color: #bfe8ff;
+}
+
+.derrota{
+  background: #fff2f2;
+  color: #8f1a1a;
+  border-color: #ffd9d9;
+}
+
+.sobreposicao{
+  position: fixed; inset: 0;
+  display: grid; place-items: center;
+  background: rgba(0,0,0,.35);
+  z-index: 50;
+}
+
+.cartaoCentral{
+  width: min(380px, 92%);
+  background: #fff;
+  border: 1px solid #eef2f7;
+  border-radius: 16px;
+  padding: 1.25rem 1.1rem 1.3rem;
+  text-align: center;
+  box-shadow: 0 12px 30px rgba(0,0,0,.18);
+  animation: surgir .22s ease-out;
+}
+
+@keyframes surgir{
+  from { transform: scale(.96); opacity: 0; }
+  to   { transform: scale(1);   opacity: 1; }
+}
+
+.rostoX line{
+  stroke: #8f1a1a;
+  stroke-width: 5px;
+  stroke-linecap: round;
+  stroke-dasharray: 22;
+  stroke-dashoffset: 22;
+  animation: desenhar .4s ease forwards;
+}
+
+@keyframes desenhar{
+  to { stroke-dashoffset: 0; }
+}

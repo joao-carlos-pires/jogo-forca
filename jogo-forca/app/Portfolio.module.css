@@ -1,0 +1,126 @@
+.container{
+  padding: 2rem 1.25rem;
+  max-width: 1080px;
+  margin: 0 auto;
+  font-family: system-ui, -apple-system, Segoe UI, Roboto, "Helvetica Neue", Arial, sans-serif;
+}
+
+.topo{
+  text-align: center;
+  padding: 2.2rem 0 1.6rem;
+}
+
+.titulo{
+  font-size: clamp(1.8rem, 2.6vw, 2.6rem);
+  margin: 0 0 .5rem 0;
+}
+
+.destaque{
+  color: #1363d1;
+}
+
+.subtitulo{
+  color: #556270;
+  max-width: 720px;
+  margin: 0 auto 1rem;
+}
+
+.acoes{
+  display: flex;
+  gap: .6rem;
+  justify-content: center;
+  margin-top: .8rem;
+  flex-wrap: wrap;
+}
+
+.botaoPrincipal{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .65rem 1rem;
+  background: linear-gradient(180deg, #2f80ed 0%, #1363d1 100%);
+  color: #fff;
+  border-radius: 10px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.botaoSecundario{
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: .62rem 1rem;
+  background: #fff;
+  color: #1f2d3a;
+  border-radius: 10px;
+  border: 1px solid #cfd8e3;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.sobre, .projetos, .contato{
+  margin-top: 2rem;
+}
+
+.sobre h2, .projetos h2, .contato h2{
+  margin: 0 0 .8rem 0;
+  font-size: 1.4rem;
+}
+
+.gradeProjetos{
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1rem;
+}
+
+@media (max-width: 900px){
+  .gradeProjetos{ grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+
+@media (max-width: 620px){
+  .gradeProjetos{ grid-template-columns: 1fr; }
+}
+
+.cartaoProjeto{
+  background: #fff;
+  border: 1px solid #eef2f7;
+  border-radius: 14px;
+  padding: 1rem;
+  box-shadow: 0 8px 20px rgba(0,0,0,.06);
+}
+
+.cartaoProjeto h3{
+  margin: 0 0 .3rem 0;
+  font-size: 1.1rem;
+}
+
+.cartaoProjeto p{
+  color: #566370;
+  margin: 0 0 .8rem 0;
+}
+
+.linkProjeto{
+  display: inline-flex;
+  align-items: center;
+  gap: .4rem;
+  text-decoration: none;
+  color: #0b63ce;
+  font-weight: 700;
+}
+
+.contato ul{
+  list-style: none;
+  padding: 0;
+  margin: .4rem 0 0 0;
+}
+
+.listaContato{
+  display: flex;
+  flex-wrap: wrap;
+  gap: .8rem 1.2rem;
+}
+
+.listaContato a{
+  color: #0b63ce;
+  text-decoration: none;
+}
